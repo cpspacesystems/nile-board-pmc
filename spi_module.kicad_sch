@@ -3081,7 +3081,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "3945b309-5d60-4d3e-a0dd-7d7fc509f6f4")
 		(property "Reference" "JP70"
@@ -3321,7 +3321,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "49d81fa8-f477-47d9-903c-cec8a8a46e6c")
 		(property "Reference" "JP78"
@@ -5807,7 +5807,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "d9127686-78ff-4a07-ad34-4f47e39c92d5")
 		(property "Reference" "JP54"

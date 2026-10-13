@@ -162,7 +162,7 @@
         "min_track_width": 0.2,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -540,7 +540,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "grebers/",
       "specctra_dsn": "",
       "step": "nile_pi_carrier.step",
       "vrml": ""
@@ -731,12 +731,12 @@
           "show": false
         }
       ],
-      "filter_string": "IC",
+      "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
       "name": "",
       "sort_asc": true,
-      "sort_field": "Reference"
+      "sort_field": "${EXCLUDE_FROM_POS_FILES}"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
