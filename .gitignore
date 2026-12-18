@@ -5,3 +5,4 @@
 *.png
 *.kicad_prl
 /production
+/plots
